@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>SMACCS Winter School 2027 – Mons</title>
+<meta name="description" content="SMACCS Winter School, 25–28 January 2027, Faculty of Engineering, University of Mons (Belgium).">
+<link rel="stylesheet" href="style.css">
+</head><body>
+
+<header class="hero">
+  <h1>SMACCS Winter School</h1>
+  <p class="meta">25–28 January 2027 · University of Mons, Belgium</p>
+  <a class="btn" href="#registration">Register</a>
+  <a class="btn alt" href="#programme">Programme</a>
+</header>
+
+<nav>
+  <a href="#key-info">Key information</a><a href="#programme">Programme</a>
+  <a href="#speakers">Speakers</a><a href="#venue">Venue</a><a href="#registration">Registration</a>
+</nav>
+
+<section id="key-info"><h2>Key information</h2>
+<dl class="grid">
+  <div><dt>Dates</dt><dd>Monday 25 – Thursday 28 January 2027</dd></div>
+  <div><dt>Venue</dt><dd>Faculty of Engineering, University of Mons, Auditorium 12</dd></div>
+  <div><dt>Registration deadline</dt><dd>11 January 2027</dd></div>
+  <div><dt>Fees</dt><dd>Free for SMACCs students, staff and speakers</dd></div>
+  <div><dt>Contact</dt><dd><a href="mailto:smaccs@umons.ac.be">smaccs@umons.ac.be</a></dd></div>
+</dl></section>
+
+<section id="programme"><h2>Programme</h2>
+<p>Seminars take place in the mornings; visits and social events in the afternoons and evenings.</p>
+<div id="prog"></div>
+<p><small>The programme is provisional and may change.</small></p></section>
+
+<section id="speakers"><h2>Speakers and contributors</h2>
+<ul id="spk"></ul></section>
+
+<section id="venue"><h2>Venue</h2>
+<p>The Winter School will be held at the
+<a href="https://web.umons.ac.be/fpms/en/">Faculty of Engineering of the University of Mons</a>,
+rue de Houdain 9, B-7000 Mons, Belgium (<strong>Auditorium 12, first floor</strong>).</p>
+<ul>
+  <li><strong>By train:</strong> the building is a 15-minute walk from Mons train station.</li>
+  <li><strong>Free parking</strong> (no reservation): rue de l'Epargne 53 (15-minute walk).</li>
+  <li><strong>Paid parking:</strong> Parking de la Halle, rue de la Halle 5, 100 m from the building.</li>
+</ul>
+<iframe title="Map" width="100%" height="320" loading="lazy"
+ src="https://www.openstreetmap.org/export/embed.html?bbox=3.945%2C50.452%2C3.960%2C50.460&amp;layer=mapnik&amp;marker=50.4565%2C3.9525"></iframe>
+<p><a href="https://www.openstreetmap.org/search?query=Rue%20de%20Houdain%209%2C%207000%20Mons">Open in OpenStreetMap</a></p>
+</section>
+
+<section id="registration"><h2>Registration</h2>
+<p><strong>Registration is mandatory.</strong> The deadline is <strong>11 January 2027</strong>.
+All participants (SMACCs students and staff, speakers, and non-SMACCs participants) must register online to record their preferences.</p>
+<ul>
+  <li>Participation in all activities is <strong>free</strong> for SMACCs students, SMACCs academic staff and speakers.</li>
+  <li>Other participants may attend the seminars and the Climate Fresk free of charge (priority to SMACCs students for the Climate Fresk in case of overcapacity).</li>
+  <li>Other participants pay a fee for lunches, the gala dinner, technical visits and social events. Contact
+  <a href="mailto:smaccs@umons.ac.be">smaccs@umons.ac.be</a> for fees and payment procedure.</li>
+</ul>
+<p><a class="btn" href="LIEN_FORMULAIRE" target="_blank" rel="noopener">Open the registration form</a></p>
+<!-- Option : formulaire intégré
+<iframe title="Registration form" src="https://tally.so/embed/VOTRE_ID" width="100%" height="900" frameborder="0"></iframe> -->
+</section>
+
+<footer>SMACCS Winter School 2027 · University of Mons ·
+<a href="mailto:smaccs@umons.ac.be">smaccs@umons.ac.be</a></footer>
+
+<script>
+fetch('programme.json').then(r=>r.json()).then(d=>{
+  document.getElementById('prog').innerHTML=d.days.map(j=>
+    `<article class="day"><h3>${j.day} · ${j.date}</h3><ul>`+
+    j.sessions.map(s=>`<li><span class="time">${s.time}</span> ${s.title}
+      <span class="tag ${s.type.toLowerCase()}">${s.type}</span></li>`).join('')+`</ul></article>`).join('');
+  document.getElementById('spk').innerHTML=d.speakers.map(s=>`<li>${s}</li>`).join('');
+});
+</script>
+</body></html>

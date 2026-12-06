@@ -1,0 +1,30 @@
+{
+ "days": [
+  {"day":"Day 1","date":"Monday 25 January","sessions":[
+    {"time":"Morning","title":"Seminars (TBC)","type":"Seminar"},
+    {"time":"Afternoon","title":"Visit: City of Mons","type":"Visit"}
+  ]},
+  {"day":"Day 2","date":"Tuesday 26 January","sessions":[
+    {"time":"Morning","title":"Seminars (TBC)","type":"Seminar"},
+    {"time":"Afternoon","title":"Visit: ENGIE Laborelec","type":"Visit"}
+  ]},
+  {"day":"Day 3","date":"Wednesday 27 January","sessions":[
+    {"time":"Morning","title":"Seminars (TBC)","type":"Seminar"},
+    {"time":"Afternoon","title":"Visit: MuMons","type":"Visit"},
+    {"time":"Evening","title":"Gala dinner","type":"Social"}
+  ]},
+  {"day":"Day 4","date":"Thursday 28 January","sessions":[
+    {"time":"Morning","title":"Seminars and Climate Fresk (TBC)","type":"Seminar"}
+  ]}
+ ],
+ "speakers": [
+  "Aude Robert (City of Brussels)",
+  "Speaker from ENGIE Laborelec",
+  "Frédéric John (Climate Fresk)",
+  "Julien Allard / Noé Diffels",
+  "Speaker from UPHF",
+  "Speaker from EHU",
+  "Speaker from IHU",
+  "Speaker from UWASA"
+ ]
+}

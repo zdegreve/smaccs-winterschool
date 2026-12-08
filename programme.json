@@ -6,10 +6,10 @@
   ]},
   {"day":"Day 2","date":"Tuesday 26 January","sessions":[
     {"time":"Morning","title":"Seminars (TBC)","type":"Seminar"},
-    {"time":"Afternoon","title":"Visit: ENGIE Laborelec","type":"Visit"}
+    {"time":"Afternoon","title":"Visit: ENGIE Laborelec (Smart Home Lab, Power Network Lab, Urban Lighting Lab)","type":"Visit"}
   ]},
   {"day":"Day 3","date":"Wednesday 27 January","sessions":[
-    {"time":"Morning","title":"Seminars (TBC)","type":"Seminar"},
+    {"time":"Morning","title":"Seminars: Dr Alexandra Mallah (UPHF), ","type":"Seminar"},
     {"time":"Afternoon","title":"Visit: MuMons","type":"Visit"},
     {"time":"Evening","title":"Gala dinner","type":"Social"}
   ]},
